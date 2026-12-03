@@ -339,7 +339,7 @@ if (currentYear > 2031) currentYear = 2031;
 
 const MESES = ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
 const DOW_NAMES = ["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
-const TIPOS = ["Adhesivo","Bandanas","Banderas","Banner","Camiseta","Conjuntos","Estampados","Impresión","Impresión Polerones","Lienzo","Mantas","Pañoletas","Pañuelos","Papel","Sublimación","Otros"]; // orden alfabético, "Otros" al final
+const TIPOS = ["Adhesivo","Bandanas","Banderas","Banner","Bolsas","Camiseta","Cojín","Conjuntos","Estampados","Impresión","Impresión Polerones","Lienzo","Mantas","Morral","Pañoletas","Pañuelos","Papel","Sublimación","Otros"]; // orden alfabético, "Otros" al final
 let data = {}; let curDate = null, curMonth = null, typeFilter = 'todos', summFilter = 'todos';
 const fmt = n => !n||isNaN(+n) ? '$0' : '$'+(+n).toLocaleString('es-CL');
 const pad = n => String(n).padStart(2,'0');

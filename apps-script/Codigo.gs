@@ -758,7 +758,7 @@ function soltarFilasVentasDeCaja(origen, marca, nombreOrigen) {
 const COM_WEBPAY_PCT = 2; // recargo Webpay que paga el cliente (igual que en los módulos de ventas)
 const TIPO_CAJA = { "Camisetas": "Camiseta", "Camisetas estampadas": "Camiseta", "Polerones": "Impresión Polerones", "Lienzo": "Lienzo", "Mantas": "Mantas",
   "Pañuelos": "Pañuelos", "Banderas": "Banderas", "Banner": "Banner", "Bandanas": "Bandanas", "Conjuntos": "Conjuntos", "Estampados": "Estampados",
-  "Impresión": "Impresión", "Sublimación": "Sublimación" };
+  "Impresión": "Impresión", "Sublimación": "Sublimación", "Cojín": "Cojín", "Bolsas": "Bolsas", "Morral": "Morral" };
 
 function esFilaAutomatica(r) { return !!(r && (r.ventaRef || r.pagoRef)); }
 
